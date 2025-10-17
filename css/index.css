@@ -1,0 +1,80 @@
+body {
+    background-color: #1E202B;
+  }
+  
+  .my-nave {
+    background-color: rgb(30, 32, 40);
+  }
+  
+  .logo-img {
+    height: 50px;
+  }
+  
+  .navbar-nav .nav-link {
+    transition: all 0.3s ease-in-out;
+  }
+  
+  .nav-link:hover {
+    border: 2px solid #4f58f4;
+    color: #009AD8 !important;
+  }
+  
+  .my-mg {
+    height: 50vh;
+    overflow: hidden;
+  }
+  
+  .find-location .my-in {
+    background-color: #0c1027;
+    color: white;
+    border-radius: 20px;
+    padding: 13px;
+  }
+  
+  .sub {
+    border-radius: 20px;
+    padding: 10px 25px;
+  }
+  
+  .cast, .cast-2 {
+    background-color: #323544;
+    border-radius: 15px;
+    padding: 20px;
+    color: white;
+    margin-bottom: 20px;
+  }
+  
+  .site-footer {
+    background-color: #262936;
+    padding: 60px 0;
+  }
+  
+  .site-footer .inp {
+    background-color: #1e202b;
+    color: white;
+    border-radius: 30px;
+    padding: 10px 20px;
+  }
+  
+  .site-footer .supmit {
+    border-radius: 30px;
+  }
+  
+  .site-footer .social-links a {
+    background: #1e202b;
+    color: #009ad8;
+    border-radius: 50%;
+    display: inline-block;
+    width: 40px;
+    height: 40px;
+    line-height: 40px;
+    text-align: center;
+    margin-right: 5px;
+    transition: 0.3s;
+  }
+  
+  .site-footer .social-links a:hover {
+    background-color: #009ad8;
+    color: white;
+  }
+  
